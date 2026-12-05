@@ -239,7 +239,6 @@ vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&e
 vless://fd90e601-a56c-42b8-aab7-aa02d26fcb04@87.242.94.43:443?encryption=none&type=ws&security=tls&sni=87.242.94.43&path=/api/v2/session/CAgikYAkk4z7&host=87.242.94.43#🔥Join+Telegram:@Farah_VPN🟣
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=chrome#🔥Join+Telegram:@Farah_VPN🟣
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&type=tcp&headerType=none#🔥Join+Telegram:@Farah_VPN🟣
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#🔥Join+Telegram:@Farah_VPN🟣
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#🔥Join+Telegram:@Farah_VPN🟣
 vless://ff0b6ba8-bed0-4c4d-bbc9-23af47582615@91.210.169.181:443?path=/api/connect&security=tls&encryption=none&insecure=0&host=wstg.datasynctrue.online&type=ws&allowInsecure=0#🔥Join+Telegram:@Farah_VPN🟣
