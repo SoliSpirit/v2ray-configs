@@ -13,6 +13,7 @@ vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&alpn=
 vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&sni=de.omgcloud.ru&alpn=http%2F1.1&fp=edge&type=grpc&serviceName=#🔥Join+Telegram:@Farah_VPN🟣
 vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&sni=de.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#🔥Join+Telegram:@Farah_VPN🟣
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;fp=firefox&amp;type=grpc&amp;allowInsecure=0&amp;sni=de5.omgcloud.ru#🔥Join+Telegram:@Farah_VPN🟣
+vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&security=tls&encryption=none&authority=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=de5.omgcloud.ru#🔥Join+Telegram:@Farah_VPN🟣
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&security=tls&encryption=none&authority=/?TELEGRAM--MARAMBASHI--MARAMBASHI&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=de5.omgcloud.ru#🔥Join+Telegram:@Farah_VPN🟣
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=de5.omgcloud.ru#🔥Join+Telegram:@Farah_VPN🟣
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?security=tls&amp;encryption=none&amp;insecure=0&amp;fp=firefox&amp;type=grpc&amp;allowInsecure=0&amp;sni=de5.omgcloud.ru#🔥Join+Telegram:@Farah_VPN🟣
