@@ -465,11 +465,13 @@ vless://977bac99-33d4-408a-91f5-0ce737793a00@172.64.159.64:80?security=none&allo
 vless://977bac99-33d4-408a-91f5-0ce737793a50@172.64.159.64:80?security=none&allowInsecure=0&encryption=none&type=ws&host=britain.vipserver14.workers.dev&path=/?ed=2048#🔥Join+Telegram:@Farah_VPN🟣
 vless://977bac99-33d4-408a-91f5-0ce737793a54@172.64.159.64:80?security=none&allowInsecure=0&encryption=none&type=ws&host=britain.vipserver14.workers.dev&path=/?ed=2048#🔥Join+Telegram:@Farah_VPN🟣
 vless://97ea73b6-2043-4238-903c-a1e3d4a43c96@172.67.74.10:2087?path=/download.php#🔥Join+Telegram:@Farah_VPN🟣
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.21.69:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=/&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.5.134:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.6.134:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.31:8080?encryption=none&host=free.nadun.store&path=%2F&security=none&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.31:8080?path=/&security=none&encryption=none&host=free.nadun.store&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.54:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
@@ -1219,5 +1221,3 @@ vmess://eyJhZGQiOiAiMTk4LjQxLjIwOC4xNzIiLCAiYWlkIjogIjAiLCAiaG9zdCI6ICJzZy1nY29y
 vmess://eyJhZGQiOiAiMTk4LjQxLjIxMi4xNTAiLCAiYWlkIjogMCwgImhvc3QiOiAiY2xhc2g2LnNzci1mcmVlLnh5eiIsICJpZCI6ICI1ZjY0ZmE2NS03YjE0LTQ5YzUtOTU0ZC1hYTE1YzZiZmNhY2QiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2Rvbmd0YWl3YW5nLmNvbSIsICJwb3J0IjogNDQzLCAicHMiOiAiXHVkODNkXHVkZDI1Sm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOXHVkODNkXHVkZmUzIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 vmess://eyJuZXQiOiAid3MiLCAidGxzIjogInRscyIsICJwb3J0IjogIjQ0MyIsICJzY3kiOiAiYXV0byIsICJ2IjogIjIiLCAic25pIjogImd1YW53YW5nLmF3c25vLmNvbSIsICJob3N0IjogImd1YW53YW5nLmF3c25vLmNvbSIsICJhZGQiOiAiMTcyLjY3LjE5MC4xNjQiLCAicHMiOiAiXHVkODNkXHVkZDI1Sm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOXHVkODNkXHVkZmUzIiwgImZwIjogImZpcmVmb3giLCAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwgInBhdGgiOiAiL2hscy9jY3R2NXBoZC5tM3U4In0=
 vmess://eyJzbmkiOiAid3d3LmdwdGNsb3VkYWkuY29tIiwgInBzIjogIlx1ZDgzZFx1ZGQyNUpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTlx1ZDgzZFx1ZGZlMyIsICJ0bHMiOiAidGxzIiwgImlkIjogImU3MGE1YjcwLWY2M2MtNDQ1MC1hZjhiLTk0OTkwY2RmODBjMCIsICJ2IjogIjIiLCAiZnAiOiAiY2hyb21lIiwgInBvcnQiOiAiNDQzIiwgIm5ldCI6ICJ3cyIsICJzY3kiOiAiYXV0byIsICJob3N0IjogInd3dy5ncHRjbG91ZGFpLmNvbSIsICJhZGQiOiAiMTcyLjY3LjE1Ni4xMjEiLCAicGF0aCI6ICIvdHJ1dGgifQ==
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.21.69:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#🔥Join+Telegram:@Farah_VPN🟣
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
