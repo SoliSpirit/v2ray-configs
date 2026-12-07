@@ -28,6 +28,7 @@ vless://b55dd203-630d-46a3-b506-c52ebcafa77c@154.222.9.98:443?security=reality&e
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443/?type=grpc&encryption=none&flow=&security=tls&sni=45.145.56.78&alpn=http/1.1&allowInsecure=1&fp=chrome&packetEncoding=xudp#🔥Join+Telegram:@Farah_VPN🟣
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;fp=edge&amp;type=grpc&amp;allowInsecure=0&amp;sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#🔥Join+Telegram:@Farah_VPN🟣
