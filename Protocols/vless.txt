@@ -406,6 +406,7 @@ vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?mode=packet-up&pa
 vless://1c3b5f09-d3f4-44cc-adfc-5d74a71d33f2@91.107.240.177:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 vless://1c3e580a-bd02-4bdb-9bfe-349903422037@uciran.wallerman-come.gq:58465?mode=gun&amp;security=none&amp;encryption=none&amp;type=grpc&amp;serviceName=#🔥Join+Telegram:@Farah_VPN🟣
 vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?path=%2Fput&security=none&encryption=none&host=ds6fb3q8fg3nh.cloudfront.net&type=ws#🔥Join+Telegram:@Farah_VPN🟣
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🔥Join+Telegram:@Farah_VPN🟣
 vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?encryption=none&type=grpc&security=tls&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&mode=gun&sni=graphregion.cleanfoodshop.org&fp=firefox#🔥Join+Telegram:@Farah_VPN🟣
 vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?encryption=none&type=grpc&security=tls&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&sni=graphregion.cleanfoodshop.org&fp=firefox#🔥Join+Telegram:@Farah_VPN🟣
 vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?encryption=none&type=grpc&security=tls&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&sni=graphregion.cleanfoodshop.org&fp=chrome#🔥Join+Telegram:@Farah_VPN🟣
