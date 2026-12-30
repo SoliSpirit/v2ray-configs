@@ -1,12 +1,13 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.214:989#🔥Join+Telegram:@Farah_VPN🟣
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.221:989#🔥Join+Telegram:@Farah_VPN🟣
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?mode=packet-up&path=/connect&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=de1.relaysurf.icu#🔥Join+Telegram:@Farah_VPN🟣
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.217:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=103.27.157.217&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#🔥Join+Telegram:@Farah_VPN🟣
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#🔥Join+Telegram:@Farah_VPN🟣
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.226:8443?alpn=h2,http/1.1&encryption=none&fp=chrome&host=103.27.157.226&mode=packet-up&path=/connect&security=tls&sni=de3.relaysurf.icu&type=xhttp#🔥Join+Telegram:@Farah_VPN🟣
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.226:8443?encryption=none&fp=chrome&mode=packet-up&path=/connect&security=tls&sni=de3.relaysurf.icu&type=xhttp#🔥Join+Telegram:@Farah_VPN🟣
 vless://9fc340d7-a6c1-40fd-95a8-fbc015344dbf@45.83.84.66:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 vless://9fc340d7-a6c1-40fd-95a8-fbc015344dbf@45.83.84.66:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 vless://a3f9d9b6-3ae4-4c47-9dbf-33b0a5c7f1a5@195.85.59.95:2082?encryption=none&security=none&type=ws&host=0210.uous1wog.workers.dev&path=%2F#🔥Join+Telegram:@Farah_VPN🟣
-vless://b7025925-f19e-4cb5-bd5e-84dc41df3fcd@45.9.14.210:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fl2.anycast-edge.online&fp=chrome&pbk=dX3SsxoyKkRJ6M3PkmG0c2MBPkaiI9RptpvXAWGbxGw&sid=0384c50357c46db1#🔥Join+Telegram:@Farah_VPN🟣
 vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@45.86.67.8:8444?security=reality&encryption=none&pbk=00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo&fp=chrome&type=grpc&serviceName=grpcsvc&sni=ger.crovani.com&sid=d49c146bda2b5eb1#🔥Join+Telegram:@Farah_VPN🟣
 vless://dbf403f4-b871-4446-8712-675562dbbb7b@195.85.59.161:8080?encryption=none&security=none&type=ws&host=0221.enedrehd.workers.dev&path=%2F%3Fed%3D2560#🔥Join+Telegram:@Farah_VPN🟣
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=deepl.com&fp=chrome&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&sid=15affa0af66dfc79&type=tcp&headerType=none#🔥Join+Telegram:@Farah_VPN🟣
