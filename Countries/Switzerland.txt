@@ -53,6 +53,7 @@ vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encr
 vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=portal.mavexa.ir#🔥Join+Telegram:@Farah_VPN🟣
 vless://a74099c6-2d46-42f7-b117-cc7ffaf09e63@139.28.98.115:443?security=reality&encryption=none&pbk=uMDJI4EuoKDaY6cCu26RACdCtBnN9DFq0JyhEZMdGhg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com#🔥Join+Telegram:@Farah_VPN🟣
 vless://af51de25-32ab-49d1-b3b1-8e22ae93b2a2@185.18.250.2:443?fp=chrome&host=worker3.yeliko7287.workers.dev&path=/6q9UJmS2CckAEFb1&security=tls&sni=worker3.yeliko7287.workers.dev&type=ws#🔥Join+Telegram:@Farah_VPN🟣
+vless://af51de25-32ab-49d1-b3b1-8e22ae93b2a2@185.18.250.2:443?fp=firefox&host=worker3.yeliko7287.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker3.yeliko7287.workers.dev&type=ws#🔥Join+Telegram:@Farah_VPN🟣
 vless://af51de25-32ab-49d1-b3b1-8e22ae93b2a2@185.18.250.2:443?path=/6q9UJmS2CckAEFb1?ed#🔥Join+Telegram:@Farah_VPN🟣
 vless://b12eebc2-369c-4f3c-96a0-a8bd150ca8d5@138.124.126.158:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Lxs8Ruv2zHH0XW5EiQmuCaScfkGPCxWjW02YDWH8pyU&security=reality&sid=eb0cca7312345678&sni=eh.vk.com&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?alpn=h2,http/1.1&encryption=none&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc#🔥Join+Telegram:@Farah_VPN🟣
